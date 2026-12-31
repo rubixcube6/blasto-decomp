@@ -17,11 +17,12 @@ Read and drawn by [`drawblf.c`](../../src/blasto/drawblf.c), [`level_faces.c`](.
 | links: where other levels join | `links_offset` | 16 bytes each |
 | the level's own objects | `objects_offset` | 184 bytes each |
 | the data of the cells | | |
+| the models of the objects | `file_offset` of each object | to the end of the file |
 
 | Offset | Member |
 |---|---|
 | 0x00 | `cells_x`, `cells_y`, `cells_z`: how many cells; `cells_y` is always 1 |
-| 0x0C | `origin_x`, `origin_y`, `origin_z` |
+| 0x0C | `origin_x`, `origin_y`, `origin_z`: the level's corner |
 | 0x18 | `cell_size_x`, `cell_size_y`, `cell_size_z`: x and z always 4096, y the height of the level |
 | 0x24 | `file_size` |
 | 0x28 | `cells_end`: where the cells' table ends |
@@ -54,7 +55,7 @@ A cell without faces has no more than 96 bytes. The faces follow the head, type 
 types: 1 (three colours), 3 (textured) and 17 (textured, seen from both sides).
 
 The list of textures: 12 bytes each, width, height, bits of a pixel (4 or 8), the number in the level's texture names, and where the picture starts, counted from the `textures_offset` in front of the data.
-A picture is its pixels and then its colours, 16 for 4 bits a pixel and 64 for 8. Neighbouring cells can share pictures.
+A picture is its pixels and then its colours, 16 for 4 bits a pixel and 64 for 8. Up to four cells share one row of pictures; the list of each is its beginning.
 
 ## Face
 
@@ -62,11 +63,11 @@ A picture is its pixels and then its colours, 16 for 4 bits a pixel and 64 for 8
 
 | Offset | Member |
 |---|---|
-| 0x00 | `normal_x`, `normal_y`, `normal_z` |
-| 0x06 | `plane_distance`; the lowest two bits say how the face lies, set when it is loaded |
+| 0x00 | `normal_x`, `normal_y`, `normal_z`: 32,767 is 1.0 |
+| 0x06 | `plane_distance`; the game puts into the lowest two bits how the face lies when it loads it |
 | 0x08 | first corner x, y, z, then `ground`: the kind of ground (4 bits), switches, and in the upper 6 bits the script's name, from 1 |
-| 0x10 | second corner, then `tag`: the upper byte is the number scripts know the face by |
-| 0x18 | third corner, then `farther_back`: how much farther back it is sorted |
+| 0x10 | second corner, then `tag`: the upper byte is the number scripts know the face by. The lower byte is a group: faces with the same script and the same group share one running script |
+| 0x18 | third corner, then `farther_back`: how much farther back it is sorted, 0 to 15 |
 | 0x20 | three colours |
 | 0x2C | textured faces: three corners in the texture, and the texture's number in the last halfword |
 
@@ -79,7 +80,19 @@ the player's distance is measured. A second level is moved when it is loaded, so
 
 ## Object
 
-`BlfObject`: the size, the centre and the file size of the model as in a [`.BLO`](BLO.md), then x, y, z at 0x80, the model's name at 0x94 and the script's name at 0xA0.
+15 levels have objects of their own, 450 in all: doors, lifts, moving rocks. None of these models exists as a file; each stands at the end of the level's file.
+
+An object's record is a copy of its model's head. The model is a whole [`.BLO`](BLO.md) with these additions (`BlfObject`):
+
+| Offset | Member |
+|---|---|
+| 0x80 | `x`, `y`, `z`: where it stands |
+| 0x90 | 1: its textures are the level's; a face's texture number is that of the level's texture names |
+| 0x91 | the first of its markers among the level's |
+| 0x92 | how many markers it has |
+| 0x94 | its name |
+| 0x9C | `file_offset`: where the model is in this file; its size is at 0x18 |
+| 0xA0 | the name of its script |
 
 ## BLFHEAD.BLH
 

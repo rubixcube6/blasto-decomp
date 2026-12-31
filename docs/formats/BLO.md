@@ -1,6 +1,6 @@
 # .BLO: models without joints
 
-73 files, `LEVEL1/BLO/*.BLO` and `LEVEL1/PRELOAD/*.BLO`: doors, crates, weapons, pickups.
+73 files, `LEVEL1/BLO/*.BLO` and `LEVEL1/PRELOAD/*.BLO`: doors, crates, weapons, pickups. The 450 models inside the [levels](BLF.md#object) have the same form.
 
 Read by [`solid_model.c`](../../src/blasto/solid_model.c) (`blo_instantiate`), drawn by the same functions as the levels.
 
@@ -19,7 +19,8 @@ Read by [`solid_model.c`](../../src/blasto/solid_model.c) (`blo_instantiate`), d
 | 0x74 | `faces_offset`: always 312 |
 | 0x78 | `file_end`: where the faces end and the textures start |
 | 0x7C | `textures_size`: from there to the end of the file |
-| 0x80 | the rest is 0 or is filled in by the game |
+| 0x80 | three words: a place. Nothing reads it in these files |
+| 0x8C | the rest is 0. In the models inside a [`.BLF`](BLF.md#object) it says more |
 
 Then:
 

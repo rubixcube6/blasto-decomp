@@ -16,7 +16,7 @@ Run by [`pathkern.c`](../../src/blasto/pathkern.c) (`gp_thread_run`). The record
 | `MENU.GP` | 508 | 1 | the menu |
 | `DAVE.GP` | 60 | 1 | nothing |
 
-Four carry the first names of programmers in the game's credits: Dylan Cuthbert, Matt Duncan, Buzz Burrowes and David Williams.
+Four carry the first names of programmers. The game's credits (`LEVEL1/TIM/FINAL4.TIM`) list Dylan Cuthbert, Matt Duncan, Buzz Burrowes and Ratdogg "Dave" Williams.
 
 ## The file
 
@@ -64,7 +64,7 @@ In the long form the kinds of further arguments follow, eight to a word, and the
 |---|---|
 | 1, 6 | a number |
 | 2, 3 | a variable, a short or an int. Below 0: on the thread's stack, counted from the top. Else in the record the script drives; when the upper half is not 0, in the record that a pointer there leads to |
-| 4 | a place in the script, counted from here |
+| 4 | a place in the script: the upper half of the argument, counted from the argument's own position |
 | 5 | a name of 8 letters |
 | 7 | a text of 16 letters |
 | 8 | a place in the section `COMMON` |
@@ -76,7 +76,7 @@ position, negated. A function leaves its result in `gp_thread->result`.
 |---|---|---|
 | 417 | `gp_load` | a value becomes the result |
 | 276 | `gp_assign` | the result goes into a variable |
-| 421 | `gp_push` | the result goes on the stack |
+| 421 | `gp_result_save` | the result goes on a stack |
 | 675 | `gp_jump_if_zero` | |
 | 688 | `gp_jump` | |
 | 679 | `gp_call` | |

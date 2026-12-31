@@ -36,13 +36,13 @@ A header of 2,048 bytes, then the program as it lies in memory. The file is 2,04
 
 ## How they start each other
 
-1. The console starts `SCUS_944.12`. It clears the block at 0x80010000, names `FRONTEND` as the next program and starts it.
+1. The console starts `SCUS_944.12`. It clears the first 192 bytes of the block at 0x80010000, writes the first sound settings and button bindings there, names `FRONTEND` as the next program and starts it.
 2. `FRONTEND.EXE` shows the menus and movies. When the player starts a game it names `BLASTO`, or `BABES` for a finished game (`ending` below is not 0).
-3. Each program starts the next one through `BOOTUP.EXE` (`exec_program`): it writes the name into the block, loads `BOOTUP.EXE` and runs it.
+3. From then on each program starts the next one through `BOOTUP.EXE` (`exec_program`): it writes the name into the block, loads `BOOTUP.EXE` and runs it.
    `BOOTUP.EXE` reads the name and loads that program.
 4. `BLASTO.EXE` and `BABES.EXE` go back to `FRONTEND` in the same way.
 
-`BABES.EXE` differs from `BLASTO.EXE` in a few lines of `main.c`: it starts the script `BABVIEW`, a gallery, in place of the player.
+`BABES.EXE` differs from `BLASTO.EXE` in a few lines of `main.c`: it begins with the level `BABES`, starts the script `BABVIEW`, a gallery, in place of the player, and leaves when start is pressed.
 
 **The block at 0x80010000** lies below every program, so it survives when the next one is loaded. It is `struct boot_mailbox` in
 [`engine.h`](../../src/engine/engine.h). The parts that decide what happens next:
@@ -61,7 +61,7 @@ A header of 2,048 bytes, then the program as it lies in memory. The file is 2,04
 ## INIT2.EXE
 
 A tool to look at memory cards and to make a "dongle", a memory card that proves who owns it. No file on the disc holds the name `INIT2`, so nothing
-starts it, and the file it reads, `DONGLE.NFO`, is not on the disc. It is an adapted sample program of the PsyQ SDK.
+starts it. It reads `DONGLE.NFO` from the hard disk of a developer's PC, through the development kit; the file is not on the disc. It is an adapted sample program of the PsyQ SDK.
 
 The dongle is a saved game named `BESCES-00000DONGLE`. The word `DONGLE` stands as plain text at byte 100 of its first block, and the title,
 company, person and date from `DONGLE.NFO` at 200, 300, 400 and 500. The functions are called `EncryptDongleInfo` and `DecryptDongleInfo`, but nothing is encrypted.

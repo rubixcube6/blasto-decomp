@@ -1,6 +1,6 @@
 # What is on the disc and never used
 
-Each line was checked against the files of the disc and the source: nothing names, starts or places it.
+Each line was checked against the files of the disc and the source: the game never uses it.
 
 ## Programs, movies and sound
 
@@ -10,6 +10,10 @@ Each line was checked against the files of the disc and the source: nothing name
 | `RATDOGG.GRR` | a movie of 113 seconds ([Movies](formats/MOVIES.md#ratdogggrr)) |
 | `ENDCAP*.STR` | six times the same filler |
 | `ENDCAP*.XA` | three sound files |
+| `DISCO.MDI` | a piece of music; the game opens only `.MMD` files ([Sound](formats/SOUND.md#mmd-and-mdi)) |
+| `ENDSCR1.TIM` to `ENDSCR4.TIM` | a picture in four parts from a demo version: Blasto says that this was only a sample and the whole game comes in the fall |
+| `NOMAP1A.TIM`, `NOMAP1B.TIM` | a second picture for a level without a map ([Maps](formats/MAPINFO.md)) |
+| `BCCHAIR`, `BLAST`, `BLASTOKF`, `FRED`, `GUN1`, `MINE` (`.BOF`) | models in older layouts, which the game refuses ([Models](formats/BOF.md)) |
 | `KEYSAVE.KEY` | a second copy of one demo ([KEY](formats/KEY.md)) |
 | `FILELIST` | a list for the build ([Archive](formats/ARCHIVE.md#filelist)) |
 

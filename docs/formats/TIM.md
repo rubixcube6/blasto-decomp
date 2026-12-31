@@ -20,11 +20,12 @@ Sony's standard picture format. 203 files.
 
 133 files have 8 bits a pixel, 25 have 4 and 45 have 16. A table of colours is always one row of 16 or 256.
 
-**The game's own rule:** a picture whose place is x 0, y 0 has none, and the game finds one for it. That is so in 132 files; the others go where the file says.
+**The game's own rule:** a picture whose place is x 0, y 0 has none, and the game finds one for it. That is so in 117 files with 4 or 8 bits a pixel. Fifteen more, with 16 bits, also have 0, 0: they are
+whole screens, such as the credits, `FINAL1.TIM` to `FINAL9.TIM`, and not textures. The others go where the file says.
 
 ## In video memory
 
-[`draw.c`](../../src/engine/draw.c) hands out the room. Textures are rounded up to 32, 64 or 128 and placed in a tree of squares (`vram_allocate`). A row of colours holds
-one table of 256 or four of 16 (`clut_allocate_256_colours`, `clut_allocate_16_colours`). Textures are kept by name, counted, and read from the disc when something asks for
+[`draw.c`](../../src/engine/draw.c) hands out the room. Textures are rounded up to 32, 64 or 128 lines, and to 32, 64 or 128 bytes across, and placed in a tree of squares (`vram_allocate`). A row of colours holds
+one table of 256 or four of up to 64 (`clut_allocate_256_colours`, `clut_allocate_16_colours`). Textures are kept by name, counted, and read from the disc when something asks for
 one that is not there (`texture_request`). The textures inside levels and models go through the same functions, but have a list of their own with 190 places
 (`global_texture_list`).

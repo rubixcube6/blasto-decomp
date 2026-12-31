@@ -6,9 +6,9 @@ Played by [`audio.c`](../../src/engine/audio.c) (`xa_play_line`) and [`xa.c`](..
 
 | File | Sectors | What |
 |---|---|---|
-| `XA/MAINDIAG.XA` | 17,344 | 23 groups of 15 lines |
+| `XA/MAINDIAG.XA` | 17,344 | 23 groups of 15 lines; the last one has 12, so 342 |
 | `XA/CANNED.XA` | 13,280 | one group, 10 lines used |
-| `XA/ENDCAP.XA`, `ENDCAP2.XA`, `ENDCAP3.XA` | 640 each | nothing plays them |
+| `XA/ENDCAP.XA`, `ENDCAP2.XA`, `ENDCAP3.XA` | 640 each | one line each; nothing plays them |
 
 **Copying them:** a normal copy of the disc's files does not hold the sound, since a file system reads 2,048 bytes of a sector and these have more. Use the disc image.
 
@@ -21,7 +21,7 @@ Played by [`audio.c`](../../src/engine/audio.c) (`xa_play_line`) and [`xa.c`](..
 | 0 to 14 | the channels 0 to 14, one line each |
 | 15 | channel 16, empty |
 | 16 to 30 | the channels 0 to 14 again |
-| 31 | empty; in the first row of a group it holds a halfword for each channel: how many sectors its line takes |
+| 31 | empty; in the first row of a group it holds a halfword for each channel: how many sectors its line lasts, those of the other channels included |
 
 The sound is Sony's XA format, mono, 18.9 kHz.
 
