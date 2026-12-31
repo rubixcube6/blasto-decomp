@@ -1,5 +1,8 @@
 # Blasto (SCUS-94412) decompilation
 
+**Status: complete.** All six programs, the data archive and the disc image rebuild 100% byte-identical. In the main game, 1,722 of 1,733 functions are C; the other 11 are kept
+as assembly, and nine of those also have a C version.
+
 A decompilation of the PlayStation game *Blasto* (US) into C source that rebuilds the six retail executables and the
 disc image byte for byte, using the developers' own toolchain (PsyQ). The game code is readable C, except for a few
 functions that the developers wrote or tuned in assembly; most of those stand beside a plain C version
