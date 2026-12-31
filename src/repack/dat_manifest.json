@@ -1,0 +1,3172 @@
+{
+ "files": [
+  {
+   "path": "LEVEL1/ANIMDAT.STE",
+   "offset": 0,
+   "size": 56
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM01.VH",
+   "offset": 56,
+   "size": 10272
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM01.VHB",
+   "offset": 10328,
+   "size": 38208
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM02.VH",
+   "offset": 48536,
+   "size": 5664
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM02.VHB",
+   "offset": 54200,
+   "size": 23392
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM03.VH",
+   "offset": 77592,
+   "size": 5664
+  },
+  {
+   "path": "LEVEL1/AUDIO/AM03.VHB",
+   "offset": 83256,
+   "size": 36672
+  },
+  {
+   "path": "LEVEL1/AUDIO/AMFX.VH",
+   "offset": 119928,
+   "size": 13856
+  },
+  {
+   "path": "LEVEL1/AUDIO/AMFX.VHB",
+   "offset": 133784,
+   "size": 106976
+  },
+  {
+   "path": "LEVEL1/AUDIO/AMVT.VH",
+   "offset": 240760,
+   "size": 3616
+  },
+  {
+   "path": "LEVEL1/AUDIO/AMVT.VHB",
+   "offset": 244376,
+   "size": 32368
+  },
+  {
+   "path": "LEVEL1/AUDIO/BABE.MMD",
+   "offset": 276744,
+   "size": 18236
+  },
+  {
+   "path": "LEVEL1/AUDIO/BABE.VH",
+   "offset": 294980,
+   "size": 10272
+  },
+  {
+   "path": "LEVEL1/AUDIO/BABE.VHB",
+   "offset": 305252,
+   "size": 199008
+  },
+  {
+   "path": "LEVEL1/AUDIO/BD01.VH",
+   "offset": 504260,
+   "size": 3616
+  },
+  {
+   "path": "LEVEL1/AUDIO/BD01.VHB",
+   "offset": 507876,
+   "size": 20720
+  },
+  {
+   "path": "LEVEL1/AUDIO/BL01.VH",
+   "offset": 528596,
+   "size": 14368
+  },
+  {
+   "path": "LEVEL1/AUDIO/BL01.VHB",
+   "offset": 542964,
+   "size": 67888
+  },
+  {
+   "path": "LEVEL1/AUDIO/CAVERNS.MMD",
+   "offset": 610852,
+   "size": 95197
+  },
+  {
+   "path": "LEVEL1/AUDIO/CAVERNS.VH",
+   "offset": 706052,
+   "size": 10272
+  },
+  {
+   "path": "LEVEL1/AUDIO/CAVERNS.VHB",
+   "offset": 716324,
+   "size": 196976
+  },
+  {
+   "path": "LEVEL1/AUDIO/CITY.MMD",
+   "offset": 913300,
+   "size": 93849
+  },
+  {
+   "path": "LEVEL1/AUDIO/CITY.VH",
+   "offset": 1007152,
+   "size": 10272
+  },
+  {
+   "path": "LEVEL1/AUDIO/CITY.VHB",
+   "offset": 1017424,
+   "size": 199008
+  },
+  {
+   "path": "LEVEL1/AUDIO/DESERT.MMD",
+   "offset": 1216432,
+   "size": 78492
+  },
+  {
+   "path": "LEVEL1/AUDIO/DESERT.VH",
+   "offset": 1294924,
+   "size": 10272
+  },
+  {
+   "path": "LEVEL1/AUDIO/DESERT.VHB",
+   "offset": 1305196,
+   "size": 199696
+  },
+  {
+   "path": "LEVEL1/AUDIO/DESRTANT.MMD",
+   "offset": 1504892,
+   "size": 51879
+  },
+  {
+   "path": "LEVEL1/AUDIO/DISCO.MDI",
+   "offset": 1556772,
+   "size": 18195
+  },
+  {
+   "path": "LEVEL1/AUDIO/DSWIM.MMD",
+   "offset": 1574968,
+   "size": 93643
+  },
+  {
+   "path": "LEVEL1/AUDIO/DSWIM.VH",
+   "offset": 1668612,
+   "size": 10784
+  },
+  {
+   "path": "LEVEL1/AUDIO/DSWIM.VHB",
+   "offset": 1679396,
+   "size": 196368
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN01.VH",
+   "offset": 1875764,
+   "size": 9248
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN01.VHB",
+   "offset": 1885012,
+   "size": 40496
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN02.VH",
+   "offset": 1925508,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN02.VHB",
+   "offset": 1930148,
+   "size": 16256
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN03.VH",
+   "offset": 1946404,
+   "size": 5664
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN03.VHB",
+   "offset": 1952068,
+   "size": 28848
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN04.VH",
+   "offset": 1980916,
+   "size": 11808
+  },
+  {
+   "path": "LEVEL1/AUDIO/EN04.VHB",
+   "offset": 1992724,
+   "size": 57056
+  },
+  {
+   "path": "LEVEL1/AUDIO/ENRB.VH",
+   "offset": 2049780,
+   "size": 5152
+  },
+  {
+   "path": "LEVEL1/AUDIO/ENRB.VHB",
+   "offset": 2054932,
+   "size": 39712
+  },
+  {
+   "path": "LEVEL1/AUDIO/FORTRESS.MMD",
+   "offset": 2094644,
+   "size": 61236
+  },
+  {
+   "path": "LEVEL1/AUDIO/FORTRESS.VH",
+   "offset": 2155880,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/AUDIO/FORTRESS.VHB",
+   "offset": 2164616,
+   "size": 198528
+  },
+  {
+   "path": "LEVEL1/AUDIO/ROBOT.MMD",
+   "offset": 2363144,
+   "size": 69900
+  },
+  {
+   "path": "LEVEL1/AUDIO/ROBOT.VH",
+   "offset": 2433044,
+   "size": 9248
+  },
+  {
+   "path": "LEVEL1/AUDIO/ROBOT.VHB",
+   "offset": 2442292,
+   "size": 193392
+  },
+  {
+   "path": "LEVEL1/AUDIO/SHLL.VH",
+   "offset": 2635684,
+   "size": 3616
+  },
+  {
+   "path": "LEVEL1/AUDIO/SHLL.VHB",
+   "offset": 2639300,
+   "size": 59264
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPIRES.MMD",
+   "offset": 2698564,
+   "size": 92695
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPIRES.VH",
+   "offset": 2791260,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPIRES.VHB",
+   "offset": 2801020,
+   "size": 192752
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT1.MMD",
+   "offset": 2993772,
+   "size": 88087
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT1.VH",
+   "offset": 3081860,
+   "size": 11296
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT1.VHB",
+   "offset": 3093156,
+   "size": 199344
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT2.MMD",
+   "offset": 3292500,
+   "size": 64621
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT2.VH",
+   "offset": 3357124,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT2.VHB",
+   "offset": 3366884,
+   "size": 198896
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT3.MMD",
+   "offset": 3565780,
+   "size": 92280
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT3.VH",
+   "offset": 3658060,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/AUDIO/SPORT3.VHB",
+   "offset": 3667820,
+   "size": 199808
+  },
+  {
+   "path": "LEVEL1/AUDIO/SWAMP.MMD",
+   "offset": 3867628,
+   "size": 87720
+  },
+  {
+   "path": "LEVEL1/AUDIO/SWAMP.VH",
+   "offset": 3955348,
+   "size": 10784
+  },
+  {
+   "path": "LEVEL1/AUDIO/SWAMP.VHB",
+   "offset": 3966132,
+   "size": 198608
+  },
+  {
+   "path": "LEVEL1/AUDIO/THEME.MMD",
+   "offset": 4164740,
+   "size": 34933
+  },
+  {
+   "path": "LEVEL1/AUDIO/THEME.VH",
+   "offset": 4199676,
+   "size": 9248
+  },
+  {
+   "path": "LEVEL1/AUDIO/THEME.VHB",
+   "offset": 4208924,
+   "size": 329824
+  },
+  {
+   "path": "LEVEL1/BLF/BABES.BLF",
+   "offset": 4538748,
+   "size": 78576
+  },
+  {
+   "path": "LEVEL1/BLF/CIT2JET.BLF",
+   "offset": 4617324,
+   "size": 64888
+  },
+  {
+   "path": "LEVEL1/BLF/CIT2SEWR.BLF",
+   "offset": 4682212,
+   "size": 87588
+  },
+  {
+   "path": "LEVEL1/BLF/CITY1.BLF",
+   "offset": 4769800,
+   "size": 2625604
+  },
+  {
+   "path": "LEVEL1/BLF/CITY3.BLF",
+   "offset": 7395404,
+   "size": 2162228
+  },
+  {
+   "path": "LEVEL1/BLF/DES2ANT1.BLF",
+   "offset": 9557632,
+   "size": 132464
+  },
+  {
+   "path": "LEVEL1/BLF/DES2ANT2.BLF",
+   "offset": 9690096,
+   "size": 202632
+  },
+  {
+   "path": "LEVEL1/BLF/DES2CIT.BLF",
+   "offset": 9892728,
+   "size": 206176
+  },
+  {
+   "path": "LEVEL1/BLF/DES2SWM1.BLF",
+   "offset": 10098904,
+   "size": 135280
+  },
+  {
+   "path": "LEVEL1/BLF/DES2SWM2.BLF",
+   "offset": 10234184,
+   "size": 145964
+  },
+  {
+   "path": "LEVEL1/BLF/DES2SWM3.BLF",
+   "offset": 10380148,
+   "size": 160796
+  },
+  {
+   "path": "LEVEL1/BLF/DESERT1.BLF",
+   "offset": 10540944,
+   "size": 8347916
+  },
+  {
+   "path": "LEVEL1/BLF/DESRTANT.BLF",
+   "offset": 18888860,
+   "size": 2263032
+  },
+  {
+   "path": "LEVEL1/BLF/DESRTSWM.BLF",
+   "offset": 21151892,
+   "size": 2900832
+  },
+  {
+   "path": "LEVEL1/BLF/FORT1.BLF",
+   "offset": 24052724,
+   "size": 5228244
+  },
+  {
+   "path": "LEVEL1/BLF/FORT5.BLF",
+   "offset": 29280968,
+   "size": 1063340
+  },
+  {
+   "path": "LEVEL1/BLF/FORT7.BLF",
+   "offset": 30344308,
+   "size": 2982336
+  },
+  {
+   "path": "LEVEL1/BLF/FORT8.BLF",
+   "offset": 33326644,
+   "size": 2088052
+  },
+  {
+   "path": "LEVEL1/BLF/FRT2LCV.BLF",
+   "offset": 35414696,
+   "size": 129068
+  },
+  {
+   "path": "LEVEL1/BLF/FRT2RCV.BLF",
+   "offset": 35543764,
+   "size": 170600
+  },
+  {
+   "path": "LEVEL1/BLF/FRT2THN.BLF",
+   "offset": 35714364,
+   "size": 121216
+  },
+  {
+   "path": "LEVEL1/BLF/FRT7TO1.BLF",
+   "offset": 35835580,
+   "size": 111960
+  },
+  {
+   "path": "LEVEL1/BLF/JET2CIT.BLF",
+   "offset": 35947540,
+   "size": 64920
+  },
+  {
+   "path": "LEVEL1/BLF/SEW2SPIR.BLF",
+   "offset": 36012460,
+   "size": 83164
+  },
+  {
+   "path": "LEVEL1/BLF/SP3TOSWP.BLF",
+   "offset": 36095624,
+   "size": 136824
+  },
+  {
+   "path": "LEVEL1/BLF/SPIRE1.BLF",
+   "offset": 36232448,
+   "size": 4262116
+  },
+  {
+   "path": "LEVEL1/BLF/SPORT1.BLF",
+   "offset": 40494564,
+   "size": 1030352
+  },
+  {
+   "path": "LEVEL1/BLF/SPORT2.BLF",
+   "offset": 41524916,
+   "size": 1704756
+  },
+  {
+   "path": "LEVEL1/BLF/SPORT3.BLF",
+   "offset": 43229672,
+   "size": 1568656
+  },
+  {
+   "path": "LEVEL1/BLF/SPR2FRT.BLF",
+   "offset": 44798328,
+   "size": 97284
+  },
+  {
+   "path": "LEVEL1/BLF/SWAMPSWM.BLF",
+   "offset": 44895612,
+   "size": 1853848
+  },
+  {
+   "path": "LEVEL1/BLF/SWP2DES1.BLF",
+   "offset": 46749460,
+   "size": 175896
+  },
+  {
+   "path": "LEVEL1/BLF/SWP2SWM1.BLF",
+   "offset": 46925356,
+   "size": 172956
+  },
+  {
+   "path": "LEVEL1/BLF/SWP2SWM2.BLF",
+   "offset": 47098312,
+   "size": 136948
+  },
+  {
+   "path": "LEVEL1/BLF/SWPTOEND.BLF",
+   "offset": 47235260,
+   "size": 302008
+  },
+  {
+   "path": "LEVEL1/BLO/BARB.BLO",
+   "offset": 47537268,
+   "size": 576
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD01.BLO",
+   "offset": 47537844,
+   "size": 5724
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD02.BLO",
+   "offset": 47543568,
+   "size": 6164
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD03.BLO",
+   "offset": 47549732,
+   "size": 6868
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD08.BLO",
+   "offset": 47556600,
+   "size": 6076
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD09.BLO",
+   "offset": 47562676,
+   "size": 6560
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD10.BLO",
+   "offset": 47569236,
+   "size": 7000
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD13.BLO",
+   "offset": 47576236,
+   "size": 5944
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD15.BLO",
+   "offset": 47582180,
+   "size": 5812
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD16.BLO",
+   "offset": 47587992,
+   "size": 7132
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD18.BLO",
+   "offset": 47595124,
+   "size": 6604
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD22.BLO",
+   "offset": 47601728,
+   "size": 6868
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD24.BLO",
+   "offset": 47608596,
+   "size": 6868
+  },
+  {
+   "path": "LEVEL1/BLO/EPSD25.BLO",
+   "offset": 47615464,
+   "size": 6252
+  },
+  {
+   "path": "LEVEL1/BLO/EXPLANT.BLO",
+   "offset": 47621716,
+   "size": 3788
+  },
+  {
+   "path": "LEVEL1/BLO/FALLBLK.BLO",
+   "offset": 47625504,
+   "size": 9220
+  },
+  {
+   "path": "LEVEL1/BLO/FLAME.BLO",
+   "offset": 47634724,
+   "size": 3216
+  },
+  {
+   "path": "LEVEL1/BLO/FLTMINE.BLO",
+   "offset": 47637940,
+   "size": 4208
+  },
+  {
+   "path": "LEVEL1/BLO/FREEZE.BLO",
+   "offset": 47642148,
+   "size": 2820
+  },
+  {
+   "path": "LEVEL1/BLO/GAMOVR.BLO",
+   "offset": 47644968,
+   "size": 8804
+  },
+  {
+   "path": "LEVEL1/BLO/GUN1.BLO",
+   "offset": 47653772,
+   "size": 1896
+  },
+  {
+   "path": "LEVEL1/BLO/HEAT.BLO",
+   "offset": 47655668,
+   "size": 2556
+  },
+  {
+   "path": "LEVEL1/BLO/INSTA.BLO",
+   "offset": 47658224,
+   "size": 3172
+  },
+  {
+   "path": "LEVEL1/BLO/JELLO.BLO",
+   "offset": 47661396,
+   "size": 1192
+  },
+  {
+   "path": "LEVEL1/BLO/KFCEGG.BLO",
+   "offset": 47662588,
+   "size": 1192
+  },
+  {
+   "path": "LEVEL1/BLO/MEGA.BLO",
+   "offset": 47663780,
+   "size": 2732
+  },
+  {
+   "path": "LEVEL1/BLO/MINE.BLO",
+   "offset": 47666512,
+   "size": 1368
+  },
+  {
+   "path": "LEVEL1/BLO/MINE1.BLO",
+   "offset": 47667880,
+   "size": 1368
+  },
+  {
+   "path": "LEVEL1/BLO/MINE2.BLO",
+   "offset": 47669248,
+   "size": 1368
+  },
+  {
+   "path": "LEVEL1/BLO/NUKE1.BLO",
+   "offset": 47670616,
+   "size": 1280
+  },
+  {
+   "path": "LEVEL1/BLO/NUKE2.BLO",
+   "offset": 47671896,
+   "size": 1632
+  },
+  {
+   "path": "LEVEL1/BLO/OXYGEN.BLO",
+   "offset": 47673528,
+   "size": 1544
+  },
+  {
+   "path": "LEVEL1/BLO/OXYGEN2.BLO",
+   "offset": 47675072,
+   "size": 7020
+  },
+  {
+   "path": "LEVEL1/BLO/PUCS.BLO",
+   "offset": 47682092,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUCS666.BLO",
+   "offset": 47683336,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUEX.BLO",
+   "offset": 47684580,
+   "size": 5284
+  },
+  {
+   "path": "LEVEL1/BLO/PUEX3.BLO",
+   "offset": 47689864,
+   "size": 4900
+  },
+  {
+   "path": "LEVEL1/BLO/PUFL.BLO",
+   "offset": 47694764,
+   "size": 1756
+  },
+  {
+   "path": "LEVEL1/BLO/PUFZ.BLO",
+   "offset": 47696520,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUG1.BLO",
+   "offset": 47697764,
+   "size": 664
+  },
+  {
+   "path": "LEVEL1/BLO/PUG2.BLO",
+   "offset": 47698428,
+   "size": 664
+  },
+  {
+   "path": "LEVEL1/BLO/PUG3.BLO",
+   "offset": 47699092,
+   "size": 3776
+  },
+  {
+   "path": "LEVEL1/BLO/PUHS.BLO",
+   "offset": 47702868,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUHS666.BLO",
+   "offset": 47704112,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUIN.BLO",
+   "offset": 47705356,
+   "size": 4612
+  },
+  {
+   "path": "LEVEL1/BLO/PUJP.BLO",
+   "offset": 47709968,
+   "size": 2424
+  },
+  {
+   "path": "LEVEL1/BLO/PUMB.BLO",
+   "offset": 47712392,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUNU.BLO",
+   "offset": 47713636,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PURF.BLO",
+   "offset": 47714880,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUSL.BLO",
+   "offset": 47716124,
+   "size": 1368
+  },
+  {
+   "path": "LEVEL1/BLO/PUVP.BLO",
+   "offset": 47717492,
+   "size": 4612
+  },
+  {
+   "path": "LEVEL1/BLO/PUVP1.BLO",
+   "offset": 47722104,
+   "size": 4612
+  },
+  {
+   "path": "LEVEL1/BLO/PUVP2.BLO",
+   "offset": 47726716,
+   "size": 4612
+  },
+  {
+   "path": "LEVEL1/BLO/PUVP3.BLO",
+   "offset": 47731328,
+   "size": 4612
+  },
+  {
+   "path": "LEVEL1/BLO/PUWS.BLO",
+   "offset": 47735940,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUXM.BLO",
+   "offset": 47737184,
+   "size": 1244
+  },
+  {
+   "path": "LEVEL1/BLO/PUZ.BLO",
+   "offset": 47738428,
+   "size": 1544
+  },
+  {
+   "path": "LEVEL1/BLO/PUZ666.BLO",
+   "offset": 47739972,
+   "size": 1544
+  },
+  {
+   "path": "LEVEL1/BLO/RAPID.BLO",
+   "offset": 47741516,
+   "size": 3700
+  },
+  {
+   "path": "LEVEL1/BLO/SAVEPNT.BLO",
+   "offset": 47745216,
+   "size": 8320
+  },
+  {
+   "path": "LEVEL1/BLO/SEEKER.BLO",
+   "offset": 47753536,
+   "size": 1280
+  },
+  {
+   "path": "LEVEL1/BLO/SKULL.BLO",
+   "offset": 47754816,
+   "size": 8672
+  },
+  {
+   "path": "LEVEL1/BLO/SPEAR.BLO",
+   "offset": 47763488,
+   "size": 884
+  },
+  {
+   "path": "LEVEL1/BLO/SPHNCTR.BLO",
+   "offset": 47764372,
+   "size": 4228
+  },
+  {
+   "path": "LEVEL1/BLO/TRIGOBJ.BLO",
+   "offset": 47768600,
+   "size": 840
+  },
+  {
+   "path": "LEVEL1/BLO/TURRET.BLO",
+   "offset": 47769440,
+   "size": 8708
+  },
+  {
+   "path": "LEVEL1/BLO/TYMBOMB.BLO",
+   "offset": 47778148,
+   "size": 1192
+  },
+  {
+   "path": "LEVEL1/BOF/ANT.BOF",
+   "offset": 47779340,
+   "size": 37200
+  },
+  {
+   "path": "LEVEL1/BOF/ANTWIZ.BOF",
+   "offset": 47816540,
+   "size": 30788
+  },
+  {
+   "path": "LEVEL1/BOF/ARAB.BOF",
+   "offset": 47847328,
+   "size": 33048
+  },
+  {
+   "path": "LEVEL1/BOF/ARABKFC.BOF",
+   "offset": 47880376,
+   "size": 28868
+  },
+  {
+   "path": "LEVEL1/BOF/BABANT1.BOF",
+   "offset": 47909244,
+   "size": 21824
+  },
+  {
+   "path": "LEVEL1/BOF/BABANT2.BOF",
+   "offset": 47931068,
+   "size": 21952
+  },
+  {
+   "path": "LEVEL1/BOF/BABCHKN.BOF",
+   "offset": 47953020,
+   "size": 5752
+  },
+  {
+   "path": "LEVEL1/BOF/BABE.BOF",
+   "offset": 47958772,
+   "size": 46724
+  },
+  {
+   "path": "LEVEL1/BOF/BABEA.BOF",
+   "offset": 48005496,
+   "size": 46112
+  },
+  {
+   "path": "LEVEL1/BOF/BABEB.BOF",
+   "offset": 48051608,
+   "size": 42980
+  },
+  {
+   "path": "LEVEL1/BOF/BABEC.BOF",
+   "offset": 48094588,
+   "size": 47080
+  },
+  {
+   "path": "LEVEL1/BOF/BABED.BOF",
+   "offset": 48141668,
+   "size": 37500
+  },
+  {
+   "path": "LEVEL1/BOF/BABEE.BOF",
+   "offset": 48179168,
+   "size": 44968
+  },
+  {
+   "path": "LEVEL1/BOF/BABEF.BOF",
+   "offset": 48224136,
+   "size": 40460
+  },
+  {
+   "path": "LEVEL1/BOF/BABEG.BOF",
+   "offset": 48264596,
+   "size": 42540
+  },
+  {
+   "path": "LEVEL1/BOF/BABEH.BOF",
+   "offset": 48307136,
+   "size": 39060
+  },
+  {
+   "path": "LEVEL1/BOF/BABEI.BOF",
+   "offset": 48346196,
+   "size": 50704
+  },
+  {
+   "path": "LEVEL1/BOF/BABEL.BOF",
+   "offset": 48396900,
+   "size": 46288
+  },
+  {
+   "path": "LEVEL1/BOF/BABEO.BOF",
+   "offset": 48443188,
+   "size": 45848
+  },
+  {
+   "path": "LEVEL1/BOF/BABEP.BOF",
+   "offset": 48489036,
+   "size": 42672
+  },
+  {
+   "path": "LEVEL1/BOF/BABES.BOF",
+   "offset": 48531708,
+   "size": 46184
+  },
+  {
+   "path": "LEVEL1/BOF/BABESPT.BOF",
+   "offset": 48577892,
+   "size": 44692
+  },
+  {
+   "path": "LEVEL1/BOF/BCCHAIR.BOF",
+   "offset": 48622584,
+   "size": 2408
+  },
+  {
+   "path": "LEVEL1/BOF/BIDCHK.BOF",
+   "offset": 48624992,
+   "size": 6312
+  },
+  {
+   "path": "LEVEL1/BOF/BLAS666.BOF",
+   "offset": 48631304,
+   "size": 75644
+  },
+  {
+   "path": "LEVEL1/BOF/BLASBLK.BOF",
+   "offset": 48706948,
+   "size": 143368
+  },
+  {
+   "path": "LEVEL1/BOF/BLASNU2.BOF",
+   "offset": 48850316,
+   "size": 31420
+  },
+  {
+   "path": "LEVEL1/BOF/BLASNUD.BOF",
+   "offset": 48881736,
+   "size": 148928
+  },
+  {
+   "path": "LEVEL1/BOF/BLAST.BOF",
+   "offset": 49030664,
+   "size": 864
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTE.BOF",
+   "offset": 49031528,
+   "size": 49404
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTED.BOF",
+   "offset": 49080932,
+   "size": 71560
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTID.BOF",
+   "offset": 49152492,
+   "size": 81288
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTJP.BOF",
+   "offset": 49233780,
+   "size": 45064
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTKF.BOF",
+   "offset": 49278844,
+   "size": 66300
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTO.BOF",
+   "offset": 49345144,
+   "size": 145404
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTOKF.BOF",
+   "offset": 49490548,
+   "size": 99836
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS0.BOF",
+   "offset": 49590384,
+   "size": 72956
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS1.BOF",
+   "offset": 49663340,
+   "size": 72956
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS2.BOF",
+   "offset": 49736296,
+   "size": 72956
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS3.BOF",
+   "offset": 49809252,
+   "size": 46332
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS4.BOF",
+   "offset": 49855584,
+   "size": 66172
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS5.BOF",
+   "offset": 49921756,
+   "size": 35452
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS6.BOF",
+   "offset": 49957208,
+   "size": 60668
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTS7.BOF",
+   "offset": 50017876,
+   "size": 50624
+  },
+  {
+   "path": "LEVEL1/BOF/BLASTSW.BOF",
+   "offset": 50068500,
+   "size": 63112
+  },
+  {
+   "path": "LEVEL1/BOF/BOSC.BOF",
+   "offset": 50131612,
+   "size": 66868
+  },
+  {
+   "path": "LEVEL1/BOF/BOSCDIE.BOF",
+   "offset": 50198480,
+   "size": 66484
+  },
+  {
+   "path": "LEVEL1/BOF/CHICKEN.BOF",
+   "offset": 50264964,
+   "size": 5632
+  },
+  {
+   "path": "LEVEL1/BOF/COP.BOF",
+   "offset": 50270596,
+   "size": 45192
+  },
+  {
+   "path": "LEVEL1/BOF/EBG.BOF",
+   "offset": 50315788,
+   "size": 28772
+  },
+  {
+   "path": "LEVEL1/BOF/ELITE.BOF",
+   "offset": 50344560,
+   "size": 36356
+  },
+  {
+   "path": "LEVEL1/BOF/EYEBOT.BOF",
+   "offset": 50380916,
+   "size": 14540
+  },
+  {
+   "path": "LEVEL1/BOF/EYEBOT2.BOF",
+   "offset": 50395456,
+   "size": 12916
+  },
+  {
+   "path": "LEVEL1/BOF/EYEBOTB.BOF",
+   "offset": 50408372,
+   "size": 15944
+  },
+  {
+   "path": "LEVEL1/BOF/FISH.BOF",
+   "offset": 50424316,
+   "size": 14440
+  },
+  {
+   "path": "LEVEL1/BOF/FISHG.BOF",
+   "offset": 50438756,
+   "size": 14440
+  },
+  {
+   "path": "LEVEL1/BOF/FISHR.BOF",
+   "offset": 50453196,
+   "size": 14440
+  },
+  {
+   "path": "LEVEL1/BOF/FLY.BOF",
+   "offset": 50467636,
+   "size": 13480
+  },
+  {
+   "path": "LEVEL1/BOF/FRED.BOF",
+   "offset": 50481116,
+   "size": 664
+  },
+  {
+   "path": "LEVEL1/BOF/GUN1.BOF",
+   "offset": 50481780,
+   "size": 5856
+  },
+  {
+   "path": "LEVEL1/BOF/HOVER.BOF",
+   "offset": 50487636,
+   "size": 31648
+  },
+  {
+   "path": "LEVEL1/BOF/JELLY.BOF",
+   "offset": 50519284,
+   "size": 12664
+  },
+  {
+   "path": "LEVEL1/BOF/JELLYB.BOF",
+   "offset": 50531948,
+   "size": 12664
+  },
+  {
+   "path": "LEVEL1/BOF/JETPACK.BOF",
+   "offset": 50544612,
+   "size": 2344
+  },
+  {
+   "path": "LEVEL1/BOF/KFC.BOF",
+   "offset": 50546956,
+   "size": 63756
+  },
+  {
+   "path": "LEVEL1/BOF/MINE.BOF",
+   "offset": 50610712,
+   "size": 5568
+  },
+  {
+   "path": "LEVEL1/BOF/PEAR1.BOF",
+   "offset": 50616280,
+   "size": 35736
+  },
+  {
+   "path": "LEVEL1/BOF/PEAR2.BOF",
+   "offset": 50652016,
+   "size": 36440
+  },
+  {
+   "path": "LEVEL1/BOF/PEAR3.BOF",
+   "offset": 50688456,
+   "size": 36704
+  },
+  {
+   "path": "LEVEL1/BOF/PEARCG.BOF",
+   "offset": 50725160,
+   "size": 20140
+  },
+  {
+   "path": "LEVEL1/BOF/PEARDNC.BOF",
+   "offset": 50745300,
+   "size": 35664
+  },
+  {
+   "path": "LEVEL1/BOF/PEARFLL.BOF",
+   "offset": 50780964,
+   "size": 20960
+  },
+  {
+   "path": "LEVEL1/BOF/PEARLAV.BOF",
+   "offset": 50801924,
+   "size": 24860
+  },
+  {
+   "path": "LEVEL1/BOF/PEARPAP.BOF",
+   "offset": 50826784,
+   "size": 12852
+  },
+  {
+   "path": "LEVEL1/BOF/PEART.BOF",
+   "offset": 50839636,
+   "size": 21176
+  },
+  {
+   "path": "LEVEL1/BOF/PLANT.BOF",
+   "offset": 50860812,
+   "size": 12460
+  },
+  {
+   "path": "LEVEL1/BOF/ROBOTA.BOF",
+   "offset": 50873272,
+   "size": 66496
+  },
+  {
+   "path": "LEVEL1/BOF/ROBOTB.BOF",
+   "offset": 50939768,
+   "size": 100628
+  },
+  {
+   "path": "LEVEL1/BOF/ROBOTH.BOF",
+   "offset": 51040396,
+   "size": 18000
+  },
+  {
+   "path": "LEVEL1/BOF/SAUCER.BOF",
+   "offset": 51058396,
+   "size": 26288
+  },
+  {
+   "path": "LEVEL1/BOF/SAUCERB.BOF",
+   "offset": 51084684,
+   "size": 27620
+  },
+  {
+   "path": "LEVEL1/BOF/SCUBA.BOF",
+   "offset": 51112304,
+   "size": 36648
+  },
+  {
+   "path": "LEVEL1/BOF/SCUBAB.BOF",
+   "offset": 51148952,
+   "size": 36648
+  },
+  {
+   "path": "LEVEL1/BOF/SCUBALD.BOF",
+   "offset": 51185600,
+   "size": 32928
+  },
+  {
+   "path": "LEVEL1/BOF/SHADOW.BOF",
+   "offset": 51218528,
+   "size": 2932
+  },
+  {
+   "path": "LEVEL1/BOF/SPIDER.BOF",
+   "offset": 51221460,
+   "size": 49704
+  },
+  {
+   "path": "LEVEL1/BOF/SPIDERS.BOF",
+   "offset": 51271164,
+   "size": 14316
+  },
+  {
+   "path": "LEVEL1/BOF/SUB.BOF",
+   "offset": 51285480,
+   "size": 12428
+  },
+  {
+   "path": "LEVEL1/BOF/TANK.BOF",
+   "offset": 51297908,
+   "size": 19580
+  },
+  {
+   "path": "LEVEL1/BOF/TINY.BOF",
+   "offset": 51317488,
+   "size": 52216
+  },
+  {
+   "path": "LEVEL1/BOF/ZBODY.BOF",
+   "offset": 51369704,
+   "size": 32012
+  },
+  {
+   "path": "LEVEL1/BOF/ZLIMB.BOF",
+   "offset": 51401716,
+   "size": 12928
+  },
+  {
+   "path": "LEVEL1/KEYDEMOS/KEY15_1.KEY",
+   "offset": 51414644,
+   "size": 6942
+  },
+  {
+   "path": "LEVEL1/KEYDEMOS/KEY17_1.KEY",
+   "offset": 51421588,
+   "size": 5884
+  },
+  {
+   "path": "LEVEL1/KEYDEMOS/KEY1_1.KEY",
+   "offset": 51427472,
+   "size": 4994
+  },
+  {
+   "path": "LEVEL1/KEYDEMOS/KEY8_1.KEY",
+   "offset": 51432468,
+   "size": 5732
+  },
+  {
+   "path": "LEVEL1/KEYDEMOS/KEYSAVE.KEY",
+   "offset": 51438200,
+   "size": 5884
+  },
+  {
+   "path": "LEVEL1/LEVELLNK/LEVELS.LK",
+   "offset": 51444084,
+   "size": 754
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP10A.TIM",
+   "offset": 51444840,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP10B.TIM",
+   "offset": 51518588,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP13A.TIM",
+   "offset": 51592336,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP13B.TIM",
+   "offset": 51666084,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP14A.TIM",
+   "offset": 51739832,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP14B.TIM",
+   "offset": 51813580,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP15A.TIM",
+   "offset": 51887328,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP15B.TIM",
+   "offset": 51961076,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP16A.TIM",
+   "offset": 52034824,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP16B.TIM",
+   "offset": 52108572,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP18A.TIM",
+   "offset": 52182320,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP18B.TIM",
+   "offset": 52256068,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP1A.TIM",
+   "offset": 52329816,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP1B.TIM",
+   "offset": 52403564,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP24A.TIM",
+   "offset": 52477312,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP24B.TIM",
+   "offset": 52551060,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP25A.TIM",
+   "offset": 52624808,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP25B.TIM",
+   "offset": 52698556,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP2A.TIM",
+   "offset": 52772304,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP2B.TIM",
+   "offset": 52846052,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP3A.TIM",
+   "offset": 52919800,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP3B.TIM",
+   "offset": 52993548,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP8A.TIM",
+   "offset": 53067296,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP8B.TIM",
+   "offset": 53141044,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP9A.TIM",
+   "offset": 53214792,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAP9B.TIM",
+   "offset": 53288540,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/MAPINFO",
+   "offset": 53362288,
+   "size": 520
+  },
+  {
+   "path": "LEVEL1/MAPS/NOMAP0A.TIM",
+   "offset": 53362808,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/NOMAP0B.TIM",
+   "offset": 53436556,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/NOMAP1A.TIM",
+   "offset": 53510304,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/MAPS/NOMAP1B.TIM",
+   "offset": 53584052,
+   "size": 73748
+  },
+  {
+   "path": "LEVEL1/NMC/BABES.NMC",
+   "offset": 53657800,
+   "size": 4916
+  },
+  {
+   "path": "LEVEL1/NMC/CITY1.NMC",
+   "offset": 53662716,
+   "size": 21512
+  },
+  {
+   "path": "LEVEL1/NMC/CITY3.NMC",
+   "offset": 53684228,
+   "size": 18008
+  },
+  {
+   "path": "LEVEL1/NMC/DES2CIT.NMC",
+   "offset": 53702236,
+   "size": 5136
+  },
+  {
+   "path": "LEVEL1/NMC/DESERT1.NMC",
+   "offset": 53707372,
+   "size": 33172
+  },
+  {
+   "path": "LEVEL1/NMC/DESRTANT.NMC",
+   "offset": 53740544,
+   "size": 13980
+  },
+  {
+   "path": "LEVEL1/NMC/DESRTSWM.NMC",
+   "offset": 53754524,
+   "size": 14680
+  },
+  {
+   "path": "LEVEL1/NMC/FORT1.NMC",
+   "offset": 53769204,
+   "size": 29788
+  },
+  {
+   "path": "LEVEL1/NMC/FORT5.NMC",
+   "offset": 53798992,
+   "size": 7680
+  },
+  {
+   "path": "LEVEL1/NMC/FORT7.NMC",
+   "offset": 53806672,
+   "size": 19552
+  },
+  {
+   "path": "LEVEL1/NMC/FORT8.NMC",
+   "offset": 53826224,
+   "size": 17252
+  },
+  {
+   "path": "LEVEL1/NMC/SPIRE1.NMC",
+   "offset": 53843476,
+   "size": 25804
+  },
+  {
+   "path": "LEVEL1/NMC/SPORT1.NMC",
+   "offset": 53869280,
+   "size": 11236
+  },
+  {
+   "path": "LEVEL1/NMC/SPORT2.NMC",
+   "offset": 53880516,
+   "size": 28876
+  },
+  {
+   "path": "LEVEL1/NMC/SPORT3.NMC",
+   "offset": 53909392,
+   "size": 28480
+  },
+  {
+   "path": "LEVEL1/PRELOAD/ASPLAT.TIM",
+   "offset": 53937872,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/PRELOAD/BLASTO.TIM",
+   "offset": 53939984,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/PRELOAD/BLFHEAD.BLH",
+   "offset": 53941552,
+   "size": 256
+  },
+  {
+   "path": "LEVEL1/PRELOAD/BLSTPLAS.TIM",
+   "offset": 53941808,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/PRELOAD/BUBBLE.TIM",
+   "offset": 53946448,
+   "size": 576
+  },
+  {
+   "path": "LEVEL1/PRELOAD/CHARGE.TIM",
+   "offset": 53947024,
+   "size": 4160
+  },
+  {
+   "path": "LEVEL1/PRELOAD/CHARGING.TIM",
+   "offset": 53951184,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/PRELOAD/ENVIRO.TIM",
+   "offset": 53953296,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/PRELOAD/EXP_16.TIM",
+   "offset": 54019376,
+   "size": 8256
+  },
+  {
+   "path": "LEVEL1/PRELOAD/FILELIST",
+   "offset": 54027632,
+   "size": 313
+  },
+  {
+   "path": "LEVEL1/PRELOAD/FLARE.TIM",
+   "offset": 54027948,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/PRELOAD/GUN1.BLO",
+   "offset": 54032588,
+   "size": 1896
+  },
+  {
+   "path": "LEVEL1/PRELOAD/HEALTH.TIM",
+   "offset": 54034484,
+   "size": 1088
+  },
+  {
+   "path": "LEVEL1/PRELOAD/LAVA.TIM",
+   "offset": 54035572,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/PRELOAD/LOADINS.TIM",
+   "offset": 54037140,
+   "size": 2592
+  },
+  {
+   "path": "LEVEL1/PRELOAD/MENUGFX.TIM",
+   "offset": 54039732,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/PRELOAD/MINE.BLO",
+   "offset": 54041300,
+   "size": 1368
+  },
+  {
+   "path": "LEVEL1/PRELOAD/NUKE2.BLO",
+   "offset": 54042668,
+   "size": 1632
+  },
+  {
+   "path": "LEVEL1/PRELOAD/NUKE2.TIM",
+   "offset": 54044300,
+   "size": 4160
+  },
+  {
+   "path": "LEVEL1/PRELOAD/PLASMA.TIM",
+   "offset": 54048460,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/PRELOAD/SHADOW.TIM",
+   "offset": 54057196,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/PRELOAD/SKULL.BLO",
+   "offset": 54061836,
+   "size": 8672
+  },
+  {
+   "path": "LEVEL1/PRELOAD/SMOKE.TIM",
+   "offset": 54070508,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/PRELOAD/SPEAR.BLO",
+   "offset": 54072076,
+   "size": 884
+  },
+  {
+   "path": "LEVEL1/PRELOAD/TRIGOBJ.BLO",
+   "offset": 54072960,
+   "size": 840
+  },
+  {
+   "path": "LEVEL1/PRELOAD/TRWHITE.TIM",
+   "offset": 54073800,
+   "size": 800
+  },
+  {
+   "path": "LEVEL1/TIM/ANT.TIM",
+   "offset": 54074600,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/BABE.TIM",
+   "offset": 54076712,
+   "size": 12832
+  },
+  {
+   "path": "LEVEL1/TIM/BFNTCTRL.TIM",
+   "offset": 54089544,
+   "size": 3376
+  },
+  {
+   "path": "LEVEL1/TIM/BFNTLGSM.TIM",
+   "offset": 54092920,
+   "size": 32832
+  },
+  {
+   "path": "LEVEL1/TIM/BFNTSMHD.TIM",
+   "offset": 54125752,
+   "size": 4672
+  },
+  {
+   "path": "LEVEL1/TIM/BFNTSMSM.TIM",
+   "offset": 54130424,
+   "size": 4160
+  },
+  {
+   "path": "LEVEL1/TIM/BFONT.TIM",
+   "offset": 54134584,
+   "size": 8256
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/CITY.TIM",
+   "offset": 54142840,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/DESERT.TIM",
+   "offset": 54208920,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/OLDSPIRE.TIM",
+   "offset": 54275000,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SPACPAGE.TIM",
+   "offset": 54341080,
+   "size": 33312
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SPIRE.TIM",
+   "offset": 54374392,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SPORT1.TIM",
+   "offset": 54440472,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SPORT2.TIM",
+   "offset": 54506552,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SPORT3.TIM",
+   "offset": 54572632,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BGROUNDS/SWAMP.TIM",
+   "offset": 54638712,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/BLOGO.TIM",
+   "offset": 54704792,
+   "size": 192
+  },
+  {
+   "path": "LEVEL1/TIM/BLST0466.TIM",
+   "offset": 54704984,
+   "size": 245780
+  },
+  {
+   "path": "LEVEL1/TIM/CLONE.TIM",
+   "offset": 54950764,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/C_EXITOF.TIM",
+   "offset": 54967692,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/C_EXITON.TIM",
+   "offset": 54969260,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/C_SCREEN.TIM",
+   "offset": 54970828,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/C_SELECT.TIM",
+   "offset": 55094252,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/DEMO.TIM",
+   "offset": 55102988,
+   "size": 2592
+  },
+  {
+   "path": "LEVEL1/TIM/ELITE.TIM",
+   "offset": 55105580,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/ENDSCR1.TIM",
+   "offset": 55107692,
+   "size": 61460
+  },
+  {
+   "path": "LEVEL1/TIM/ENDSCR2.TIM",
+   "offset": 55169152,
+   "size": 61460
+  },
+  {
+   "path": "LEVEL1/TIM/ENDSCR3.TIM",
+   "offset": 55230612,
+   "size": 61460
+  },
+  {
+   "path": "LEVEL1/TIM/ENDSCR4.TIM",
+   "offset": 55292072,
+   "size": 61460
+  },
+  {
+   "path": "LEVEL1/TIM/ENV/CHAPEL.TIM",
+   "offset": 55353532,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/ENV/CHAPEL2.TIM",
+   "offset": 55419612,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/ENV/CHAPEL4.TIM",
+   "offset": 55485692,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/ENV/CHAPEL5.TIM",
+   "offset": 55551772,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/ENV/ENVIRO.TIM",
+   "offset": 55617852,
+   "size": 66080
+  },
+  {
+   "path": "LEVEL1/TIM/EPOD.TIM",
+   "offset": 55683932,
+   "size": 12832
+  },
+  {
+   "path": "LEVEL1/TIM/EXP_16BW.TIM",
+   "offset": 55696764,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/EYEBOSS.TIM",
+   "offset": 55713692,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/EYEBOT.TIM",
+   "offset": 55715804,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/FEATHR.TIM",
+   "offset": 55717916,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL1.TIM",
+   "offset": 55720028,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL2.TIM",
+   "offset": 55982192,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL3.TIM",
+   "offset": 56244356,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL4.TIM",
+   "offset": 56506520,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL5.TIM",
+   "offset": 56768684,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL6.TIM",
+   "offset": 57030848,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL7.TIM",
+   "offset": 57293012,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL8.TIM",
+   "offset": 57555176,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FINAL9.TIM",
+   "offset": 57817340,
+   "size": 262164
+  },
+  {
+   "path": "LEVEL1/TIM/FIRE.TIM",
+   "offset": 58079504,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/FIREBALL.TIM",
+   "offset": 58084144,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/FIREGLOW.TIM",
+   "offset": 58086256,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/FISH.TIM",
+   "offset": 58087824,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/FLASH.TIM",
+   "offset": 58092464,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/FORCE.TIM",
+   "offset": 58094032,
+   "size": 8256
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/C_EXITOF.TIM",
+   "offset": 58102288,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/C_EXITON.TIM",
+   "offset": 58103856,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_CARD1B.TIM",
+   "offset": 58105424,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_CARD1C.TIM",
+   "offset": 58114032,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_CARD2A.TIM",
+   "offset": 58122640,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_CARD2B.TIM",
+   "offset": 58131248,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_CARD2C.TIM",
+   "offset": 58139856,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_MESS1.TIM",
+   "offset": 58148464,
+   "size": 12064
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_MESS2.TIM",
+   "offset": 58160528,
+   "size": 6304
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_NEEDLE.TIM",
+   "offset": 58166832,
+   "size": 1440
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_OVERLY.TIM",
+   "offset": 58168272,
+   "size": 12064
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/M_SWITCH.TIM",
+   "offset": 58180336,
+   "size": 13984
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_ARROW.TIM",
+   "offset": 58194320,
+   "size": 4132
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_BKNOB1.TIM",
+   "offset": 58198452,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_BKNOB2.TIM",
+   "offset": 58208212,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_BKNOB3.TIM",
+   "offset": 58217972,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_BKNOB4.TIM",
+   "offset": 58227732,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_BKNOB5.TIM",
+   "offset": 58237492,
+   "size": 2848
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_DIAL.TIM",
+   "offset": 58240340,
+   "size": 12400
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_GLASS.TIM",
+   "offset": 58252740,
+   "size": 12400
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_MONO.TIM",
+   "offset": 58265140,
+   "size": 8090
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_NEEDLE.TIM",
+   "offset": 58273232,
+   "size": 1440
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/S_OVERLY.TIM",
+   "offset": 58274672,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/V_OVERLY.TIM",
+   "offset": 58291600,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/FRONTEND/V_VERBOS.TIM",
+   "offset": 58308528,
+   "size": 5408
+  },
+  {
+   "path": "LEVEL1/TIM/JELLY.TIM",
+   "offset": 58313936,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/JET.TIM",
+   "offset": 58316048,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/JETPUFF.TIM",
+   "offset": 58320688,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/LEGAL1.TIM",
+   "offset": 58329424,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/LEGAL2.TIM",
+   "offset": 58452848,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/LEGAL3.TIM",
+   "offset": 58576272,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/LITNING.TIM",
+   "offset": 58699696,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN1.TIM",
+   "offset": 58704336,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN2.TIM",
+   "offset": 58835952,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN3.TIM",
+   "offset": 58967568,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN4.TIM",
+   "offset": 59099184,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN5.TIM",
+   "offset": 59230800,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN6.TIM",
+   "offset": 59362416,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN7.TIM",
+   "offset": 59494032,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADIN8.TIM",
+   "offset": 59625648,
+   "size": 131616
+  },
+  {
+   "path": "LEVEL1/TIM/LOADING.TIM",
+   "offset": 59757264,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/L_BLASTO.TIM",
+   "offset": 59758832,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/L_SCEA.TIM",
+   "offset": 59882256,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/L_SISA.TIM",
+   "offset": 60005680,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/MAP2.TIM",
+   "offset": 60129104,
+   "size": 74272
+  },
+  {
+   "path": "LEVEL1/TIM/MAP3.TIM",
+   "offset": 60203376,
+   "size": 74272
+  },
+  {
+   "path": "LEVEL1/TIM/MENUGFX.TIM",
+   "offset": 60277648,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD1B.TIM",
+   "offset": 60279216,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD1C.TIM",
+   "offset": 60287824,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD2.TIM",
+   "offset": 60296432,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD2A.TIM",
+   "offset": 60305040,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD2B.TIM",
+   "offset": 60313648,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_CARD2C.TIM",
+   "offset": 60322256,
+   "size": 8608
+  },
+  {
+   "path": "LEVEL1/TIM/M_MESS1.TIM",
+   "offset": 60330864,
+   "size": 12064
+  },
+  {
+   "path": "LEVEL1/TIM/M_MESS2.TIM",
+   "offset": 60342928,
+   "size": 6304
+  },
+  {
+   "path": "LEVEL1/TIM/M_NEEDLE.TIM",
+   "offset": 60349232,
+   "size": 1440
+  },
+  {
+   "path": "LEVEL1/TIM/M_OVERLY.TIM",
+   "offset": 60350672,
+   "size": 12064
+  },
+  {
+   "path": "LEVEL1/TIM/M_SCREEN.TIM",
+   "offset": 60362736,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/M_SWITCH.TIM",
+   "offset": 60486160,
+   "size": 13984
+  },
+  {
+   "path": "LEVEL1/TIM/NFLASH.TIM",
+   "offset": 60500144,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/NUFIRE.TIM",
+   "offset": 60501712,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/NUKE.TIM",
+   "offset": 60510448,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/PLASBIT.TIM",
+   "offset": 60519184,
+   "size": 800
+  },
+  {
+   "path": "LEVEL1/TIM/RINGS.TIM",
+   "offset": 60519984,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/SCOPE1.TIM",
+   "offset": 60528720,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SCOPE2.TIM",
+   "offset": 60533360,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SCOPE3.TIM",
+   "offset": 60538000,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SCOPE4.TIM",
+   "offset": 60542640,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SHADOW.TIM",
+   "offset": 60547280,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SHEIK.TIM",
+   "offset": 60551920,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/SMASH.TIM",
+   "offset": 60554032,
+   "size": 4640
+  },
+  {
+   "path": "LEVEL1/TIM/SNOT.TIM",
+   "offset": 60558672,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/SPARK.TIM",
+   "offset": 60560784,
+   "size": 2592
+  },
+  {
+   "path": "LEVEL1/TIM/SPLAT.TIM",
+   "offset": 60563376,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/STEAM1.TIM",
+   "offset": 60580304,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/STEAM2.TIM",
+   "offset": 60597232,
+   "size": 8736
+  },
+  {
+   "path": "LEVEL1/TIM/S_ARROW.TIM",
+   "offset": 60605968,
+   "size": 4132
+  },
+  {
+   "path": "LEVEL1/TIM/S_BKNOB1.TIM",
+   "offset": 60610100,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/S_BKNOB2.TIM",
+   "offset": 60619860,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/S_BKNOB3.TIM",
+   "offset": 60629620,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/S_BKNOB4.TIM",
+   "offset": 60639380,
+   "size": 9760
+  },
+  {
+   "path": "LEVEL1/TIM/S_BKNOB5.TIM",
+   "offset": 60649140,
+   "size": 2848
+  },
+  {
+   "path": "LEVEL1/TIM/S_DIAL.TIM",
+   "offset": 60651988,
+   "size": 12400
+  },
+  {
+   "path": "LEVEL1/TIM/S_GLASS.TIM",
+   "offset": 60664388,
+   "size": 12400
+  },
+  {
+   "path": "LEVEL1/TIM/S_MONO.TIM",
+   "offset": 60676788,
+   "size": 8090
+  },
+  {
+   "path": "LEVEL1/TIM/S_NEEDLE.TIM",
+   "offset": 60684880,
+   "size": 1440
+  },
+  {
+   "path": "LEVEL1/TIM/S_OVERLY.TIM",
+   "offset": 60686320,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/S_SCREEN.TIM",
+   "offset": 60703248,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/S_SHADOW.TIM",
+   "offset": 60826672,
+   "size": 1824
+  },
+  {
+   "path": "LEVEL1/TIM/TINY.TIM",
+   "offset": 60828496,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/TINYEYE.TIM",
+   "offset": 60830608,
+   "size": 2112
+  },
+  {
+   "path": "LEVEL1/TIM/TRANSP.TIM",
+   "offset": 60832720,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/VORTEX.TIM",
+   "offset": 60849648,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/V_OVERLY.TIM",
+   "offset": 60866576,
+   "size": 16928
+  },
+  {
+   "path": "LEVEL1/TIM/V_SCREEN.TIM",
+   "offset": 60883504,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/V_VERBOS.TIM",
+   "offset": 61006928,
+   "size": 5408
+  },
+  {
+   "path": "LEVEL1/TIM/WARNING.TIM",
+   "offset": 61012336,
+   "size": 327700
+  },
+  {
+   "path": "LEVEL1/TIM/WARNING2.TIM",
+   "offset": 61340036,
+   "size": 123424
+  },
+  {
+   "path": "LEVEL1/TIM/WAYPOINT.TIM",
+   "offset": 61463460,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/WEB.TIM",
+   "offset": 61465028,
+   "size": 1568
+  },
+  {
+   "path": "LEVEL1/TIM/ZAP.TIM",
+   "offset": 61466596,
+   "size": 4640
+  },
+  {
+   "path": "MODULES/BUZZ.GP",
+   "offset": 61471236,
+   "size": 9376
+  },
+  {
+   "path": "MODULES/CHARDEF.GP",
+   "offset": 61480612,
+   "size": 31680
+  },
+  {
+   "path": "MODULES/DAVE.GP",
+   "offset": 61512292,
+   "size": 60
+  },
+  {
+   "path": "MODULES/DYLAN.GP",
+   "offset": 61512352,
+   "size": 27152
+  },
+  {
+   "path": "MODULES/LEVELS.GP",
+   "offset": 61539504,
+   "size": 1984
+  },
+  {
+   "path": "MODULES/MATT.GP",
+   "offset": 61541488,
+   "size": 121588
+  },
+  {
+   "path": "MODULES/MENU.GP",
+   "offset": 61663076,
+   "size": 508
+  },
+  {
+   "path": "MODULES/PATHS.GP",
+   "offset": 61663584,
+   "size": 82272
+  },
+  {
+   "path": "XA/CANNED.XH",
+   "offset": 61745856,
+   "size": 140
+  },
+  {
+   "path": "XA/MAINDIAG.XH",
+   "offset": 61745996,
+   "size": 228
+  }
+ ],
+ "children": {
+  "": [
+   "LEVEL1",
+   "MODULES",
+   "XA"
+  ],
+  "LEVEL1": [
+   "ANIMDAT.STE",
+   "AUDIO",
+   "BLF",
+   "BLO",
+   "BOF",
+   "KEYDEMOS",
+   "LEVELLNK",
+   "MAPS",
+   "NMC",
+   "PRELOAD",
+   "TIM"
+  ],
+  "LEVEL1/AUDIO": [
+   "AM01.VH",
+   "AM01.VHB",
+   "AM02.VH",
+   "AM02.VHB",
+   "AM03.VH",
+   "AM03.VHB",
+   "AMFX.VH",
+   "AMFX.VHB",
+   "AMVT.VH",
+   "AMVT.VHB",
+   "BABE.MMD",
+   "BABE.VH",
+   "BABE.VHB",
+   "BD01.VH",
+   "BD01.VHB",
+   "BL01.VH",
+   "BL01.VHB",
+   "CAVERNS.MMD",
+   "CAVERNS.VH",
+   "CAVERNS.VHB",
+   "CITY.MMD",
+   "CITY.VH",
+   "CITY.VHB",
+   "DESERT.MMD",
+   "DESERT.VH",
+   "DESERT.VHB",
+   "DESRTANT.MMD",
+   "DISCO.MDI",
+   "DSWIM.MMD",
+   "DSWIM.VH",
+   "DSWIM.VHB",
+   "EN01.VH",
+   "EN01.VHB",
+   "EN02.VH",
+   "EN02.VHB",
+   "EN03.VH",
+   "EN03.VHB",
+   "EN04.VH",
+   "EN04.VHB",
+   "ENRB.VH",
+   "ENRB.VHB",
+   "FORTRESS.MMD",
+   "FORTRESS.VH",
+   "FORTRESS.VHB",
+   "ROBOT.MMD",
+   "ROBOT.VH",
+   "ROBOT.VHB",
+   "SHLL.VH",
+   "SHLL.VHB",
+   "SPIRES.MMD",
+   "SPIRES.VH",
+   "SPIRES.VHB",
+   "SPORT1.MMD",
+   "SPORT1.VH",
+   "SPORT1.VHB",
+   "SPORT2.MMD",
+   "SPORT2.VH",
+   "SPORT2.VHB",
+   "SPORT3.MMD",
+   "SPORT3.VH",
+   "SPORT3.VHB",
+   "SWAMP.MMD",
+   "SWAMP.VH",
+   "SWAMP.VHB",
+   "THEME.MMD",
+   "THEME.VH",
+   "THEME.VHB"
+  ],
+  "LEVEL1/BLF": [
+   "BABES.BLF",
+   "CIT2JET.BLF",
+   "CIT2SEWR.BLF",
+   "CITY1.BLF",
+   "CITY3.BLF",
+   "DES2ANT1.BLF",
+   "DES2ANT2.BLF",
+   "DES2CIT.BLF",
+   "DES2SWM1.BLF",
+   "DES2SWM2.BLF",
+   "DES2SWM3.BLF",
+   "DESERT1.BLF",
+   "DESRTANT.BLF",
+   "DESRTSWM.BLF",
+   "FORT1.BLF",
+   "FORT5.BLF",
+   "FORT7.BLF",
+   "FORT8.BLF",
+   "FRT2LCV.BLF",
+   "FRT2RCV.BLF",
+   "FRT2THN.BLF",
+   "FRT7TO1.BLF",
+   "JET2CIT.BLF",
+   "SEW2SPIR.BLF",
+   "SP3TOSWP.BLF",
+   "SPIRE1.BLF",
+   "SPORT1.BLF",
+   "SPORT2.BLF",
+   "SPORT3.BLF",
+   "SPR2FRT.BLF",
+   "SWAMPSWM.BLF",
+   "SWP2DES1.BLF",
+   "SWP2SWM1.BLF",
+   "SWP2SWM2.BLF",
+   "SWPTOEND.BLF"
+  ],
+  "LEVEL1/BLO": [
+   "BARB.BLO",
+   "EPSD01.BLO",
+   "EPSD02.BLO",
+   "EPSD03.BLO",
+   "EPSD08.BLO",
+   "EPSD09.BLO",
+   "EPSD10.BLO",
+   "EPSD13.BLO",
+   "EPSD15.BLO",
+   "EPSD16.BLO",
+   "EPSD18.BLO",
+   "EPSD22.BLO",
+   "EPSD24.BLO",
+   "EPSD25.BLO",
+   "EXPLANT.BLO",
+   "FALLBLK.BLO",
+   "FLAME.BLO",
+   "FLTMINE.BLO",
+   "FREEZE.BLO",
+   "GAMOVR.BLO",
+   "GUN1.BLO",
+   "HEAT.BLO",
+   "INSTA.BLO",
+   "JELLO.BLO",
+   "KFCEGG.BLO",
+   "MEGA.BLO",
+   "MINE.BLO",
+   "MINE1.BLO",
+   "MINE2.BLO",
+   "NUKE1.BLO",
+   "NUKE2.BLO",
+   "OXYGEN.BLO",
+   "OXYGEN2.BLO",
+   "PUCS.BLO",
+   "PUCS666.BLO",
+   "PUEX.BLO",
+   "PUEX3.BLO",
+   "PUFL.BLO",
+   "PUFZ.BLO",
+   "PUG1.BLO",
+   "PUG2.BLO",
+   "PUG3.BLO",
+   "PUHS.BLO",
+   "PUHS666.BLO",
+   "PUIN.BLO",
+   "PUJP.BLO",
+   "PUMB.BLO",
+   "PUNU.BLO",
+   "PURF.BLO",
+   "PUSL.BLO",
+   "PUVP.BLO",
+   "PUVP1.BLO",
+   "PUVP2.BLO",
+   "PUVP3.BLO",
+   "PUWS.BLO",
+   "PUXM.BLO",
+   "PUZ.BLO",
+   "PUZ666.BLO",
+   "RAPID.BLO",
+   "SAVEPNT.BLO",
+   "SEEKER.BLO",
+   "SKULL.BLO",
+   "SPEAR.BLO",
+   "SPHNCTR.BLO",
+   "TRIGOBJ.BLO",
+   "TURRET.BLO",
+   "TYMBOMB.BLO"
+  ],
+  "LEVEL1/BOF": [
+   "ANT.BOF",
+   "ANTWIZ.BOF",
+   "ARAB.BOF",
+   "ARABKFC.BOF",
+   "BABANT1.BOF",
+   "BABANT2.BOF",
+   "BABCHKN.BOF",
+   "BABE.BOF",
+   "BABEA.BOF",
+   "BABEB.BOF",
+   "BABEC.BOF",
+   "BABED.BOF",
+   "BABEE.BOF",
+   "BABEF.BOF",
+   "BABEG.BOF",
+   "BABEH.BOF",
+   "BABEI.BOF",
+   "BABEL.BOF",
+   "BABEO.BOF",
+   "BABEP.BOF",
+   "BABES.BOF",
+   "BABESPT.BOF",
+   "BCCHAIR.BOF",
+   "BIDCHK.BOF",
+   "BLAS666.BOF",
+   "BLASBLK.BOF",
+   "BLASNU2.BOF",
+   "BLASNUD.BOF",
+   "BLAST.BOF",
+   "BLASTE.BOF",
+   "BLASTED.BOF",
+   "BLASTID.BOF",
+   "BLASTJP.BOF",
+   "BLASTKF.BOF",
+   "BLASTO.BOF",
+   "BLASTOKF.BOF",
+   "BLASTS0.BOF",
+   "BLASTS1.BOF",
+   "BLASTS2.BOF",
+   "BLASTS3.BOF",
+   "BLASTS4.BOF",
+   "BLASTS5.BOF",
+   "BLASTS6.BOF",
+   "BLASTS7.BOF",
+   "BLASTSW.BOF",
+   "BOSC.BOF",
+   "BOSCDIE.BOF",
+   "CHICKEN.BOF",
+   "COP.BOF",
+   "EBG.BOF",
+   "ELITE.BOF",
+   "EYEBOT.BOF",
+   "EYEBOT2.BOF",
+   "EYEBOTB.BOF",
+   "FISH.BOF",
+   "FISHG.BOF",
+   "FISHR.BOF",
+   "FLY.BOF",
+   "FRED.BOF",
+   "GUN1.BOF",
+   "HOVER.BOF",
+   "JELLY.BOF",
+   "JELLYB.BOF",
+   "JETPACK.BOF",
+   "KFC.BOF",
+   "MINE.BOF",
+   "PEAR1.BOF",
+   "PEAR2.BOF",
+   "PEAR3.BOF",
+   "PEARCG.BOF",
+   "PEARDNC.BOF",
+   "PEARFLL.BOF",
+   "PEARLAV.BOF",
+   "PEARPAP.BOF",
+   "PEART.BOF",
+   "PLANT.BOF",
+   "ROBOTA.BOF",
+   "ROBOTB.BOF",
+   "ROBOTH.BOF",
+   "SAUCER.BOF",
+   "SAUCERB.BOF",
+   "SCUBA.BOF",
+   "SCUBAB.BOF",
+   "SCUBALD.BOF",
+   "SHADOW.BOF",
+   "SPIDER.BOF",
+   "SPIDERS.BOF",
+   "SUB.BOF",
+   "TANK.BOF",
+   "TINY.BOF",
+   "ZBODY.BOF",
+   "ZLIMB.BOF"
+  ],
+  "LEVEL1/KEYDEMOS": [
+   "KEY15_1.KEY",
+   "KEY17_1.KEY",
+   "KEY1_1.KEY",
+   "KEY8_1.KEY",
+   "KEYSAVE.KEY"
+  ],
+  "LEVEL1/LEVELLNK": [
+   "LEVELS.LK"
+  ],
+  "LEVEL1/MAPS": [
+   "MAP10A.TIM",
+   "MAP10B.TIM",
+   "MAP13A.TIM",
+   "MAP13B.TIM",
+   "MAP14A.TIM",
+   "MAP14B.TIM",
+   "MAP15A.TIM",
+   "MAP15B.TIM",
+   "MAP16A.TIM",
+   "MAP16B.TIM",
+   "MAP18A.TIM",
+   "MAP18B.TIM",
+   "MAP1A.TIM",
+   "MAP1B.TIM",
+   "MAP24A.TIM",
+   "MAP24B.TIM",
+   "MAP25A.TIM",
+   "MAP25B.TIM",
+   "MAP2A.TIM",
+   "MAP2B.TIM",
+   "MAP3A.TIM",
+   "MAP3B.TIM",
+   "MAP8A.TIM",
+   "MAP8B.TIM",
+   "MAP9A.TIM",
+   "MAP9B.TIM",
+   "MAPINFO",
+   "NOMAP0A.TIM",
+   "NOMAP0B.TIM",
+   "NOMAP1A.TIM",
+   "NOMAP1B.TIM"
+  ],
+  "LEVEL1/NMC": [
+   "BABES.NMC",
+   "CITY1.NMC",
+   "CITY3.NMC",
+   "DES2CIT.NMC",
+   "DESERT1.NMC",
+   "DESRTANT.NMC",
+   "DESRTSWM.NMC",
+   "FORT1.NMC",
+   "FORT5.NMC",
+   "FORT7.NMC",
+   "FORT8.NMC",
+   "SPIRE1.NMC",
+   "SPORT1.NMC",
+   "SPORT2.NMC",
+   "SPORT3.NMC"
+  ],
+  "LEVEL1/PRELOAD": [
+   "ASPLAT.TIM",
+   "BLASTO.TIM",
+   "BLFHEAD.BLH",
+   "BLSTPLAS.TIM",
+   "BUBBLE.TIM",
+   "CHARGE.TIM",
+   "CHARGING.TIM",
+   "ENVIRO.TIM",
+   "EXP_16.TIM",
+   "FILELIST",
+   "FLARE.TIM",
+   "GUN1.BLO",
+   "HEALTH.TIM",
+   "LAVA.TIM",
+   "LOADINS.TIM",
+   "MENUGFX.TIM",
+   "MINE.BLO",
+   "NUKE2.BLO",
+   "NUKE2.TIM",
+   "PLASMA.TIM",
+   "SHADOW.TIM",
+   "SKULL.BLO",
+   "SMOKE.TIM",
+   "SPEAR.BLO",
+   "TRIGOBJ.BLO",
+   "TRWHITE.TIM"
+  ],
+  "LEVEL1/TIM": [
+   "ANT.TIM",
+   "BABE.TIM",
+   "BFNTCTRL.TIM",
+   "BFNTLGSM.TIM",
+   "BFNTSMHD.TIM",
+   "BFNTSMSM.TIM",
+   "BFONT.TIM",
+   "BGROUNDS",
+   "BLOGO.TIM",
+   "BLST0466.TIM",
+   "CLONE.TIM",
+   "C_EXITOF.TIM",
+   "C_EXITON.TIM",
+   "C_SCREEN.TIM",
+   "C_SELECT.TIM",
+   "DEMO.TIM",
+   "ELITE.TIM",
+   "ENDSCR1.TIM",
+   "ENDSCR2.TIM",
+   "ENDSCR3.TIM",
+   "ENDSCR4.TIM",
+   "ENV",
+   "EPOD.TIM",
+   "EXP_16BW.TIM",
+   "EYEBOSS.TIM",
+   "EYEBOT.TIM",
+   "FEATHR.TIM",
+   "FINAL1.TIM",
+   "FINAL2.TIM",
+   "FINAL3.TIM",
+   "FINAL4.TIM",
+   "FINAL5.TIM",
+   "FINAL6.TIM",
+   "FINAL7.TIM",
+   "FINAL8.TIM",
+   "FINAL9.TIM",
+   "FIRE.TIM",
+   "FIREBALL.TIM",
+   "FIREGLOW.TIM",
+   "FISH.TIM",
+   "FLASH.TIM",
+   "FORCE.TIM",
+   "FRONTEND",
+   "JELLY.TIM",
+   "JET.TIM",
+   "JETPUFF.TIM",
+   "LEGAL1.TIM",
+   "LEGAL2.TIM",
+   "LEGAL3.TIM",
+   "LITNING.TIM",
+   "LOADIN1.TIM",
+   "LOADIN2.TIM",
+   "LOADIN3.TIM",
+   "LOADIN4.TIM",
+   "LOADIN5.TIM",
+   "LOADIN6.TIM",
+   "LOADIN7.TIM",
+   "LOADIN8.TIM",
+   "LOADING.TIM",
+   "L_BLASTO.TIM",
+   "L_SCEA.TIM",
+   "L_SISA.TIM",
+   "MAP2.TIM",
+   "MAP3.TIM",
+   "MENUGFX.TIM",
+   "M_CARD1B.TIM",
+   "M_CARD1C.TIM",
+   "M_CARD2.TIM",
+   "M_CARD2A.TIM",
+   "M_CARD2B.TIM",
+   "M_CARD2C.TIM",
+   "M_MESS1.TIM",
+   "M_MESS2.TIM",
+   "M_NEEDLE.TIM",
+   "M_OVERLY.TIM",
+   "M_SCREEN.TIM",
+   "M_SWITCH.TIM",
+   "NFLASH.TIM",
+   "NUFIRE.TIM",
+   "NUKE.TIM",
+   "PLASBIT.TIM",
+   "RINGS.TIM",
+   "SCOPE1.TIM",
+   "SCOPE2.TIM",
+   "SCOPE3.TIM",
+   "SCOPE4.TIM",
+   "SHADOW.TIM",
+   "SHEIK.TIM",
+   "SMASH.TIM",
+   "SNOT.TIM",
+   "SPARK.TIM",
+   "SPLAT.TIM",
+   "STEAM1.TIM",
+   "STEAM2.TIM",
+   "S_ARROW.TIM",
+   "S_BKNOB1.TIM",
+   "S_BKNOB2.TIM",
+   "S_BKNOB3.TIM",
+   "S_BKNOB4.TIM",
+   "S_BKNOB5.TIM",
+   "S_DIAL.TIM",
+   "S_GLASS.TIM",
+   "S_MONO.TIM",
+   "S_NEEDLE.TIM",
+   "S_OVERLY.TIM",
+   "S_SCREEN.TIM",
+   "S_SHADOW.TIM",
+   "TINY.TIM",
+   "TINYEYE.TIM",
+   "TRANSP.TIM",
+   "VORTEX.TIM",
+   "V_OVERLY.TIM",
+   "V_SCREEN.TIM",
+   "V_VERBOS.TIM",
+   "WARNING.TIM",
+   "WARNING2.TIM",
+   "WAYPOINT.TIM",
+   "WEB.TIM",
+   "ZAP.TIM"
+  ],
+  "LEVEL1/TIM/BGROUNDS": [
+   "CITY.TIM",
+   "DESERT.TIM",
+   "OLDSPIRE.TIM",
+   "SPACPAGE.TIM",
+   "SPIRE.TIM",
+   "SPORT1.TIM",
+   "SPORT2.TIM",
+   "SPORT3.TIM",
+   "SWAMP.TIM"
+  ],
+  "LEVEL1/TIM/ENV": [
+   "CHAPEL.TIM",
+   "CHAPEL2.TIM",
+   "CHAPEL4.TIM",
+   "CHAPEL5.TIM",
+   "ENVIRO.TIM"
+  ],
+  "LEVEL1/TIM/FRONTEND": [
+   "C_EXITOF.TIM",
+   "C_EXITON.TIM",
+   "M_CARD1B.TIM",
+   "M_CARD1C.TIM",
+   "M_CARD2A.TIM",
+   "M_CARD2B.TIM",
+   "M_CARD2C.TIM",
+   "M_MESS1.TIM",
+   "M_MESS2.TIM",
+   "M_NEEDLE.TIM",
+   "M_OVERLY.TIM",
+   "M_SWITCH.TIM",
+   "S_ARROW.TIM",
+   "S_BKNOB1.TIM",
+   "S_BKNOB2.TIM",
+   "S_BKNOB3.TIM",
+   "S_BKNOB4.TIM",
+   "S_BKNOB5.TIM",
+   "S_DIAL.TIM",
+   "S_GLASS.TIM",
+   "S_MONO.TIM",
+   "S_NEEDLE.TIM",
+   "S_OVERLY.TIM",
+   "V_OVERLY.TIM",
+   "V_VERBOS.TIM"
+  ],
+  "MODULES": [
+   "BUZZ.GP",
+   "CHARDEF.GP",
+   "DAVE.GP",
+   "DYLAN.GP",
+   "LEVELS.GP",
+   "MATT.GP",
+   "MENU.GP",
+   "PATHS.GP"
+  ],
+  "XA": [
+   "CANNED.XH",
+   "MAINDIAG.XH"
+  ]
+ },
+ "term_names": {
+  "85": "0051060010ca04006b1e0000f8c90400",
+  "121": "0051060010ca04006b1e0000f8c90400",
+  "189": "0051060010ca04006b1e0000f8c90400",
+  "282": "0051060010ca04006b1e0000f8c90400",
+  "288": "0051060010ca04006b1e0000f8c90400",
+  "290": "0051060010ca04006b1e0000f8c90400",
+  "322": "0051060010ca04006b1e0000f8c90400",
+  "338": "0051060010ca04006b1e0000f8c90400",
+  "365": "0051060010ca04006b1e0000f8c90400",
+  "495": "00170600dcc904006b1e0000c4c90400",
+  "501": "00170600dcc904006b1e0000c4c90400",
+  "527": "00170600dcc904006b1e0000c4c90400",
+  "485": "0051060010ca04006b1e0000f8c90400",
+  "17": "80e3040044ca04006b1e00002cca0400",
+  "536": "80e3040044ca04006b1e00002cca0400",
+  "539": "80e3040044ca04006b1e00002cca0400",
+  "5": "80e1040078ca04006b1e000060ca0400"
+ },
+ "extra_records": {
+  "0": "4f56455252554e000000000000000000feffffff00000000",
+  "1": "80e2040080e10400feffffff80ca0400971a000080e30400"
+ },
+ "gaps": [
+  {
+   "offset": 706049,
+   "hex": "375100"
+  },
+  {
+   "offset": 1007149,
+   "hex": "9c2400"
+  },
+  {
+   "offset": 1556771,
+   "hex": "64"
+  },
+  {
+   "offset": 1574967,
+   "hex": "64"
+  },
+  {
+   "offset": 1668611,
+   "hex": "0e"
+  },
+  {
+   "offset": 2791259,
+   "hex": "71"
+  },
+  {
+   "offset": 3081859,
+   "hex": "24"
+  },
+  {
+   "offset": 3357121,
+   "hex": "737074"
+  },
+  {
+   "offset": 4199673,
+   "hex": "746865"
+  },
+  {
+   "offset": 51421586,
+   "hex": "0000"
+  },
+  {
+   "offset": 51432466,
+   "hex": "0000"
+  },
+  {
+   "offset": 51444838,
+   "hex": "3520"
+  },
+  {
+   "offset": 54027945,
+   "hex": "66696c"
+  },
+  {
+   "offset": 58273230,
+   "hex": "1000"
+  },
+  {
+   "offset": 60684878,
+   "hex": "1000"
+  }
+ ],
+ "record_count": 540
+}

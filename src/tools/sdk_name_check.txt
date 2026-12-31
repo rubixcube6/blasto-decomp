@@ -1,0 +1,4 @@
+# sdk_name_check.py lists — own-code functions sharing a PsyQ SDK export name.
+# allow:   the name is forced by the toolchain/link (justify it).
+# pending: legacy coined name, queued for rename — this list may only shrink.
+

@@ -1,0 +1,30 @@
+# MS-DOS Player (Takeda Toshiya), the DOS emulator that runs the developers' CPE2X.EXE (tools/cpe2x.sh).  Kept untouched under
+# src/sdk/msdos/ (gitignored, like the SDK trees); sibling of sdk_manifest.sha1, which lists only what sdk_setup.py installs
+# from the PsyQ CDs.  Read by tools/msdos_setup.py (--verify, --install) and tools/setup.py.
+# source: https://takeda-toshiya.my.coocan.jp/msdos/msdos.7z   (page: https://takeda-toshiya.my.coocan.jp/msdos/)
+# the build used is the archive's binary/i286_x86/msdos.exe ("MS-DOS Player (i80286)")
+#
+# Known-good versions.  An install is accepted when every file is that of ONE of them.  Each block starts with
+# "version <readme date> <sha1 of msdos.7z>"; the file rows are relative to src/sdk/msdos/ (msdos.exe is the archive's
+# binary/i286_x86/msdos.exe, the others its license/ and readme.txt).  The FIRST block is third_party/msdos.7z.
+# A version is added only after all six EXEs came out byte-identical with it.
+#
+# checked 2026-12-02: all six EXEs byte-identical; 3,740,363 bytes; no longer on the author's site (found 2026-12-31)
+version 2026-11-29 d9377d44fedc93f76f1684e23821282396a38078
+a3ad96226dc46ced6552b6ded058234e69b88a51  msdos.exe
+aa743ba633c6d4aff0dbc5c7130c1e6b1c2bf97a  readme.txt
+74a8a6531a42e124df07ab5599aad63870fa0bd4  license/COPYING.txt
+c4cd5ba6f665cf9ecb44e0620c2c76140566cfc6  license/softfloat3/COPYING.txt
+491f99ec8ed94ae13b07e7008c82fc518c37cf5d  license/softfloat3/README.txt
+3d4ddb203d906a5b2efe1e9c9adaa8ff3945a79c  license/softfloat/README.txt
+e36ce357656efe521896196574d555a1358aca81  license/np21w/お察しください.txt
+# first recorded version (2026-11-19); 2,840,942 bytes; no longer
+# downloadable (the author replaced the archive; found 2026-12-02): supply it from a copy with setup.py --msdos
+version 2026-11-18 48fae79e77df3cec71d9032514d67f2a5ce4857b
+0f0e743cde6c05ed781c6e3fc3023d228cd5aa09  msdos.exe
+5d65788fc61c25b4b2030ce93ea4a6ccb9caa0d0  readme.txt
+74a8a6531a42e124df07ab5599aad63870fa0bd4  license/COPYING.txt
+c4cd5ba6f665cf9ecb44e0620c2c76140566cfc6  license/softfloat3/COPYING.txt
+491f99ec8ed94ae13b07e7008c82fc518c37cf5d  license/softfloat3/README.txt
+3d4ddb203d906a5b2efe1e9c9adaa8ff3945a79c  license/softfloat/README.txt
+e36ce357656efe521896196574d555a1358aca81  license/np21w/お察しください.txt

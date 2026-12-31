@@ -1,0 +1,12 @@
+# What setup.py makes from your own copies of the game and the SDK: never commit it.
+/Blasto.bin
+/Blasto.cue
+/Blasto Retail Game/
+/exe_staging/
+/extracted/
+/exe_assets/
+/src/sdk/
+
+# what the build makes
+/src/build/
+__pycache__/
