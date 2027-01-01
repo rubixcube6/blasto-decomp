@@ -1,5 +1,7 @@
 # Blasto (SCUS-94412) decompilation
 
+<img src="docs/images/cover.jpg" alt="The cover of Blasto for the PlayStation" width="40%" align="left">
+
 **Status: complete.** All six programs, the data archive and the disc image rebuild 100% byte-identical. In the main game, 1,722 of 1,733 functions are C; the other 11 are kept
 as assembly, and nine of those also have a C version.
 
@@ -9,6 +11,8 @@ functions that the developers wrote or tuned in assembly; most of those stand be
 ([progress](docs/PROGRESS.md), [the functions](docs/HAND_TUNED.md)).
 
 This repository holds no part of the game's data and none of Sony's SDK. You need your own copies of both.
+
+<br clear="left">
 
 | Folder | What |
 |---|---|
@@ -100,7 +104,7 @@ file against its checksum and runs PsyQ's compilers and `PSYMAKE` under Wine.
 What this project wrote (the C source as we worded it, the tools and the documentation) is given to the public domain under [CC0 1.0](LICENSE): use it for anything,
 without asking.
 
-That covers only what we wrote. The game *Blasto*, its code, data, text, pictures and sound, and Sony's PsyQ SDK and its sample programs belong to their owners, and nothing here gives any
+That covers only what we wrote. The game *Blasto*, its code, data, text, pictures and sound, its cover shown above, and Sony's PsyQ SDK and its sample programs belong to their owners, and nothing here gives any
 rights to them. MS-DOS Player in `third_party/` is Takeda Toshiya's, under the GNU General Public License, version 2. `src/init2/` follows a sample program of the SDK closely, because the game's own program does.
 
 This is an independent, unofficial project. It is not affiliated with, authorised or endorsed by Sony or anyone else who holds rights to the game.
