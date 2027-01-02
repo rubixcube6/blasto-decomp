@@ -1,4 +1,4 @@
-# Blasto (SCUS-94412) Matching decompilation
+# Blasto (SCUS-94412) Matching Decompilation
 
 <img src="docs/images/cover.jpg" alt="The cover of Blasto for the PlayStation" width="40%" align="left">
 
